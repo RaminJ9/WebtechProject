@@ -1,0 +1,25 @@
+services:
+    database:
+        image: mysql:latest
+        ports:
+            - "3306:3306"
+        environment:
+            MYSQL_ROOT_PASSWORD: password
+            MYSQL_DATABASE: laravel
+        command: mysqld
+        volumes:
+            - dev-db:/var/lib/mysql
+    database-explorer:
+        image: phpmyadmin
+        restart: unless-stopped
+        ports:
+            - 8036:80
+        environment:
+            PMA_ARBITRARY: 1
+            PMA_HOST: database
+            PMA_PORT: 3306
+            PMA_USER: root
+            PMA_PASSWORD: password
+# volumes part should do so that every time u use the database, it wont delete all of your stuff, that u added to the database
+volumes:
+    dev-db:

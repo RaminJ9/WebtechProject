@@ -1,0 +1,119 @@
+body {
+  margin: 0%;
+  padding: 0%;
+  font-family: serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.homePageNavBar {
+  display: flex;
+  width: 100%;
+  height: 75px;
+  background-color: #fff;
+  position: sticky;
+  top: 0%;
+  z-index: 1000;
+  border-bottom-style: solid;
+  border-color: #030844;
+  border-bottom-width: 5px;
+}
+
+#imageIdHomebutton {
+  height: 50px;
+  width: 50px;
+  margin-top: 10px;
+  margin-left: 5px;
+  float: left;
+}
+
+#nameOfSite {
+  color: black;
+  margin: auto;
+  font-size: 50px;
+  font-family: serif;
+}
+
+#login {
+  position: absolute;
+  right: 0;
+  margin: 15px;
+  height: 50px;
+  width: 50px;
+}
+
+
+
+#title {
+font-family: serif;
+
+align-self: center;
+
+}
+#addEvent{
+    align-self: center;
+
+}
+
+
+.container {
+
+    align-self: center;
+}
+
+#createEvent{
+
+    align-self: center;
+
+}
+
+#addEvent{
+    display: flex;
+    flex-direction: row;
+}
+
+#createEvent{
+    display: flex;
+    flex-direction: column;
+}
+
+#eventContainer{
+
+    width: 90%;
+    height: 300px;
+}
+
+.divDesign{
+    width: auto;
+    
+}
+
+#buttonstodolistplace{
+
+  display: flex;
+  flex-direction: row;
+}
+
+#editbutton{
+
+
+}
+
+#deletebutton{
+
+
+}
+
+.taskBox{
+  background-color: #BDBDBD;
+}
+
+/* the outer table */
+.table {
+  border: 1px solid #000;      
+}
+/* the inner things / cells, inside the table  */
+.table th, .table td { 
+  border: 1px solid #000;      
+  margin: 4px;                
+}

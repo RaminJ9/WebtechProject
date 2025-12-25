@@ -1,0 +1,112 @@
+body{
+
+    margin: 0%;
+    padding: 0%;
+    background-image: url(../images/image-homepage.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: serif;
+
+}
+
+.homePageNavBar{
+
+    display: flex;
+    width: 100%;
+    height: 75px;
+    background-color: #fff;
+    position: sticky;
+    top: 0%;
+    z-index: 1000;
+    border-bottom-style: solid;
+    border-color: #030844;
+    border-bottom-width: 5px;
+
+}
+
+#imageIdHomebutton{
+
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 5px;
+    float: left;
+
+}
+
+#nameOfSite{
+
+    color: black;
+    margin: auto;
+    font-size: 50px;
+    font-family: serif;
+
+}
+
+#login{
+
+    position: absolute;
+    right: 0;
+    margin: 15px;
+    height: 50px;
+    width: 50px;
+
+}
+
+#mainbodyHomepage{
+    display: flex;
+}
+
+#mainbodyLeftside{
+
+    max-width: 50%;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.buttonClass{
+
+    margin: 5px;
+
+}
+
+#landingpageButton{
+
+    border-radius: 5px;
+    font-size: 16px;
+    width: 150px;
+    height: 30px;
+
+}
+
+#landingpageButton:hover{
+
+    color: white;
+    background-color: #030844;
+    transform: translateY(-2px);
+
+}
+
+#homepageFooter{
+
+    background-color:#030844;
+    width: 100%;
+    height: 250px;
+    position: absolute;
+    bottom: 0%;
+
+}
+
+#homepageFooter p{
+
+    color: white;
+
+}

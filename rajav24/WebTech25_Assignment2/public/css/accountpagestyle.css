@@ -1,0 +1,82 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    background-image: url(../images/background-login-sundown-beach.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    flex-direction: column;
+    display: flex;
+
+
+}
+
+
+.homePageNavBar{
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: 75px;
+    background-color: white;
+    position: sticky;
+    top: 0px;
+
+    border-bottom-style: solid;
+    border-color: #030844;
+    border-bottom-width: 5px;
+
+}
+
+#imageIdHomebutton{
+    height: 50px;
+    width: 50px;
+    margin-top: 10px;
+    margin-left: 5px;
+
+    float: left;
+
+}
+
+#nameOfSite{
+
+    color: black;
+
+    margin: auto;
+
+    font-size: 50px;
+    font-family: serif;
+
+}
+
+#login{
+    position: absolute;
+    right: 0%;
+    margin: 15px;
+    height: 50px;
+    width: 50px;
+    
+}
+
+#loginDivMainBlock{
+
+    width: 500px;
+    height: 550px;
+    border-color: black;
+    border-style: solid;
+    margin: 10px;
+    background: transparent;
+    backdrop-filter: blur(15px);
+    
+    align-items: center;
+    align-self: center;
+    flex-direction: column;
+}
+
+#loginTitle{
+    font-size: 35px;
+    align-self: center;
+    color: white;
+    font-family: serif;
+}
